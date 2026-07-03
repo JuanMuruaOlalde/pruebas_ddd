@@ -1,3 +1,10 @@
+El contenido de este archivo no se utilizará para nada. Está guardado solo por si acaso.
+========================================================================================
+
+
+
+=====================================================================
+
 struct Elevator {
     max_floor: i32,
     min_floor: i32,
@@ -56,3 +63,6 @@ mod tests {
         assert_eq!(elevator.current_floor, elevator.min_floor);
     }
 }
+
+=========================================================================
+
